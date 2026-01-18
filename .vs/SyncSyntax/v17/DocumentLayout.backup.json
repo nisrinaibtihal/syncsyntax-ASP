@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\views\\post\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\views\\post\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\models\\viewmodels\\postviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\models\\viewmodels\\postviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|c:\\users\\nisa\\source\\repos\\syncsyntax\\syncsyntax\\syncsyntax\\migrations\\20251019103142_addlikecounttopost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E2D3ED5-EF3B-4CFB-AF37-9908B33FEE80}|SyncSyntax\\SyncSyntax.csproj|solutionrelative:syncsyntax\\migrations\\20251019103142_addlikecounttopost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\appsettings.json",
+              "RelativeDocumentMoniker": "SyncSyntax\\appsettings.json",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\appsettings.json",
+              "RelativeToolTip": "SyncSyntax\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T17:52:30.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SyncSyntax\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SyncSyntax\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T01:46:56.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Navbar.cshtml",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeDocumentMoniker": "SyncSyntax\\Views\\Shared\\_Navbar.cshtml",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeToolTip": "SyncSyntax\\Views\\Shared\\_Navbar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T01:00:31.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "SyncSyntax\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Models\\Category.cs",
+              "RelativeToolTip": "SyncSyntax\\Models\\Category.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T01:00:12.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Views\\Post\\Detail.cshtml",
+              "RelativeDocumentMoniker": "SyncSyntax\\Views\\Post\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Views\\Post\\Detail.cshtml",
+              "RelativeToolTip": "SyncSyntax\\Views\\Post\\Detail.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T00:35:16.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Views\\Post\\Index.cshtml",
+              "RelativeDocumentMoniker": "SyncSyntax\\Views\\Post\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Views\\Post\\Index.cshtml",
+              "RelativeToolTip": "SyncSyntax\\Views\\Post\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-19T10:33:17.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "SyncSyntax\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Controllers\\PostController.cs",
+              "RelativeToolTip": "SyncSyntax\\Controllers\\PostController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:32:43.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251019103142_AddLikeCountToPost.cs",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Migrations\\20251019103142_AddLikeCountToPost.cs",
+              "RelativeDocumentMoniker": "SyncSyntax\\Migrations\\20251019103142_AddLikeCountToPost.cs",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Migrations\\20251019103142_AddLikeCountToPost.cs",
+              "RelativeToolTip": "SyncSyntax\\Migrations\\20251019103142_AddLikeCountToPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:31:42.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "SyncSyntax\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Models\\Post.cs",
+              "RelativeToolTip": "SyncSyntax\\Models\\Post.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T01:16:37.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PostViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Models\\ViewModels\\PostViewModel.cs",
+              "RelativeDocumentMoniker": "SyncSyntax\\Models\\ViewModels\\PostViewModel.cs",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Models\\ViewModels\\PostViewModel.cs",
+              "RelativeToolTip": "SyncSyntax\\Models\\ViewModels\\PostViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T15:03:39.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SyncSyntax\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\nisa\\source\\repos\\SyncSyntax\\SyncSyntax\\SyncSyntax\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SyncSyntax\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-15T14:14:34.956Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
